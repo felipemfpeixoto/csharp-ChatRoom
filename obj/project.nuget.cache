@@ -1,0 +1,11 @@
+{
+  "version": 2,
+  "dgSpecHash": "NJJEZ7TlKuc=",
+  "success": true,
+  "projectFilePath": "/Users/felipepeixoto/Documents/Estudos/csharp/websocket_server/websocket_studies/websocket_studies.csproj",
+  "expectedPackageFiles": [
+    "/Users/felipepeixoto/.nuget/packages/microsoft.aspnetcore.openapi/10.0.2/microsoft.aspnetcore.openapi.10.0.2.nupkg.sha512",
+    "/Users/felipepeixoto/.nuget/packages/microsoft.openapi/2.0.0/microsoft.openapi.2.0.0.nupkg.sha512"
+  ],
+  "logs": []
+}
